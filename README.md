@@ -1,7 +1,7 @@
 # Attention-is-all-you-need-
 # 📚 "Attention Is All You Need" — PhD-Level Annotations & Implementation
 
-> A scholarly analysis of Vaswani et al.'s seminal 2017 paper that introduced the Transformer architecture, the foundation of modern AI systems including GPT, BERT, Claude, and LLaMA.
+> A scholarly analysis of Vaswani et al.'s seminal 2017 paper that introduced the Transformer architecture, the foundation of modern AI systems including GPT, BERT, T5 and LLaMA.
 
 ---
 
